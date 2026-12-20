@@ -118,6 +118,6 @@ The insights aim to help BrightTV:
 
 ---
 
-**Author:** Elias
+**Author:** Elias Lehlohonolo Makwela
 
 **Focus Areas:** Data Analytics | SQL | Customer Analytics | Business Intelligence | Data Visualisation | Customer Value Management
